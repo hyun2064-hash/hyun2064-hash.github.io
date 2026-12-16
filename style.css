@@ -1,0 +1,17 @@
+:root { color-scheme: light dark; --bg: #fff; --text: #1f2328; --sub: #59636e; --line: #d8dee4; --link: #0b57d0; }
+@media (prefers-color-scheme: dark) {
+  :root { --bg: #15181c; --text: #e6e9ed; --sub: #a0a9b4; --line: #343b44; --link: #8ab4f8; }
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--text); font: 17px/1.75 "Malgun Gothic", "Apple SD Gothic Neo", "Noto Sans KR", sans-serif; word-break: keep-all; overflow-wrap: anywhere; }
+header, main, footer { max-width: 720px; margin: 0 auto; padding: 0 20px; }
+header { padding-top: 24px; padding-bottom: 16px; border-bottom: 1px solid var(--line); display: flex; flex-wrap: wrap; gap: 4px 20px; justify-content: space-between; }
+header a { text-decoration: none; }
+header a:first-child { color: var(--text); font-weight: 700; }
+h1 { font-size: 32px; line-height: 1.35; margin: 48px 0 16px; }
+h2 { font-size: 21px; line-height: 1.45; margin: 40px 0 8px; }
+p { margin: 10px 0; }
+ul { margin: 10px 0; padding-left: 22px; }
+li { margin: 8px 0; }
+a { color: var(--link); text-underline-offset: 3px; }
+footer { margin-top: 56px; padding-top: 20px; padding-bottom: 48px; border-top: 1px solid var(--line); color: var(--sub); font-size: 15px; }
